@@ -67,7 +67,7 @@
     "reactflow": "^11.10.4",
     "remark-gfm": "^3.0.1",
     "socket.io-client": "^4.7.2",
-    "vercel": "^32.4.1"
+    "vercel": "^69.2.0"
   },
   "devDependencies": {
     "@capacitor/cli": "5.2.3",
